@@ -18,7 +18,7 @@ persons = (List<PERSON>) <
             country = <"England">
         >
     >
-    [01235] = < -- etc >
+    [01235] = <...>    -- etc
 >
 --------
 
@@ -28,7 +28,7 @@ The basic design principle of ODIN is to be able to represent data in a way that
 
 The ODIN syntax as described above has a number of useful characteristics that enable the extensive use of paths to navigate it, and express references. These include:
 
-* each `<>` block following an `=` or a type name corresponds to an object (i.e. an instance of some type in an information model); the angle brackets in a generic type name such as `List<PERSON>` are part of the type name;
+* each `<>` block corresponds to an object (i.e. an instance of some type in an information model), except for the angle brackets in a generic type name such as `List<PERSON>`, which are part of the type name;
 * the name before an '=' is always an attribute name or else a container element key, which attaches to the attribute of the enclosing block;
 * the formal type of leaf values can be inferred purely from syntax;
 * paths can be formed by navigating down a tree branch and concatenating attribute name, container keys (where they are encountered) and '/' characters;
